@@ -1,0 +1,25 @@
+{
+  "name": "tc-kimlik-no-validator",
+  "version": "0.1.0",
+  "description": "Validate a Turkish national identity number (TC Kimlik No) with its two check digits.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "tckn": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "tc-kimlik",
+    "turkey",
+    "id-verification",
+    "kyc",
+    "validation",
+    "checksum"
+  ],
+  "license": "MIT"
+}
